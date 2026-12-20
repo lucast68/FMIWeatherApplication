@@ -15,7 +15,7 @@ def prepare_features(df, scaler, history_days: int = 14):
     required_basic = ["temperature", "wind_speed"]
     missing = [col for col in required_basic if col not in df.columns]
     if missing:
-        raise ValueError(f"Följande kolumner saknas i DataFrame: {missing}")
+        raise ValueError(f"The following columns are missing in DataFrame: {missing}")
 
     df = df.copy()
 
